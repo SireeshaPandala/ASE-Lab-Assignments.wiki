@@ -16,10 +16,34 @@
 
 ## Login Page:
 
-It will have the details like Username and Password. 
+The application opens with a page which the user needs to either login or register. If the user needs to login,it will have the details like Username and Password. 
+
+![Application](https://github.com/SireeshaPandala/ASE-Lab-Assignments/blob/master/Documentation/Lab2b.PNG)
+
+![Login](https://github.com/SireeshaPandala/ASE-Lab-Assignments/blob/master/Documentation/Lab2a.PNG)
+
+![User](https://github.com/SireeshaPandala/ASE-Lab-Assignments/blob/master/Documentation/Lab2d.PNG)
 
 
 ## Register Page:
 
-The Register Page below is for sign up.
+The Register Page below is for sign up.If the user doesn't had an account, he needs to register.
 
+![Register](https://github.com/SireeshaPandala/ASE-Lab-Assignments/blob/master/Documentation/Lab2c.PNG)
+ 
+
+## Mashup Application:
+
+In this Application , a word can be translated into any language given in the check list and also its popular videos of Youtube can be displayed on screen.
+
+![Popular](https://github.com/SireeshaPandala/ASE-Lab-Assignments/blob/master/Documentation/Lab2e.PNG)
+
+![Translate](https://github.com/SireeshaPandala/ASE-Lab-Assignments/blob/master/Documentation/Lab2f.PNG)
+
+
+
+## JSLint: The JavaScript Code Quality Tool. This file allows JSLint to be run from a web browser. It can accept a source program and analyze it without sending it over the network. 
+
+![JSLint](https://github.com/SireeshaPandala/ASE-Lab-Assignments/blob/master/Documentation/Lab2g.PNG)
+
+![Checking](https://github.com/SireeshaPandala/ASE-Lab-Assignments/blob/master/Documentation/Lab2h.PNG)
