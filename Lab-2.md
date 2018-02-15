@@ -8,7 +8,7 @@
 
 ### ICP team ID: 6-2
 
-**Summary of Lab Assignment 2 **
+**Summary of Lab Assignment 2:**
 1. Create a Web Application using Bootstrap Framework having Login, Register, Home and Contact pages.
 2. Using HTML 5 as the Local Storage.
 3. Making all the pages look aesthetic using jQuery.
@@ -27,7 +27,7 @@ The application opens with a page which the user needs to either login or regist
 
 ## Register Page:
 
-The Register Page below is for sign up.If the user doesn't had an account, he needs to register.
+The Register Page below is for sign up. If the user doesn't had an account, he needs to register.
 
 ![Register](https://github.com/SireeshaPandala/ASE-Lab-Assignments/blob/master/Documentation/Lab2c.PNG)
  
@@ -42,7 +42,9 @@ In this Application , a word can be translated into any language given in the ch
 
 
 
-## JSLint: The JavaScript Code Quality Tool. This file allows JSLint to be run from a web browser. It can accept a source program and analyze it without sending it over the network. 
+## JSLint: 
+
+The JavaScript Code Quality Tool. This file allows JSLint to be run from a web browser. It can accept a source program and analyze it without sending it over the network. 
 
 ![JSLint](https://github.com/SireeshaPandala/ASE-Lab-Assignments/blob/master/Documentation/Lab2g.PNG)
 
