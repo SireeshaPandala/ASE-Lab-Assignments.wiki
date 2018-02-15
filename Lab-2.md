@@ -30,6 +30,10 @@ The application opens with a page which the user needs to either login or regist
 The Register Page below is for sign up. If the user doesn't had an account, he needs to register.
 
 ![Register](https://github.com/SireeshaPandala/ASE-Lab-Assignments/blob/master/Documentation/Lab2c.PNG)
+
+## Contact Page:
+
+![Contact](https://github.com/SireeshaPandala/ASE-Lab-Assignments/blob/master/Documentation/Lab2i.PNG)
  
 
 ## Mashup Application:
