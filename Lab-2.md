@@ -6,8 +6,6 @@
 
 ### Class id: 24
 
-### Wiki link: https://github.com/SireeshaPandala/ASE-Lab-Assignments/wiki/Lab-2
-
 ### ICP team ID: 6-2
 
 **Summary of Lab Assignment 2 **
